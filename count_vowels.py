@@ -1,4 +1,5 @@
 n = input()
+n = n.lower()
 vowels = "aeiou"
 count = 0
 for letter in n:
